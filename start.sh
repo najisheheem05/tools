@@ -12,8 +12,3 @@ sudo pacman -S git base-devel
 
 sudo pacman -S wget curl make cmake nano vim
 
-git clone https://github.com/caelestia-dots/caelestia.git ~/.local/share/caelestia
-
-fish ~/.local/share/caelestia/install.fish
-
-
